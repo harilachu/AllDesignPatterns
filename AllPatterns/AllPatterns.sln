@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AllPatterns", "AllPatterns.csproj", "{3541AC13-3CF1-2B49-DE79-50E425671B4D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3541AC13-3CF1-2B49-DE79-50E425671B4D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3541AC13-3CF1-2B49-DE79-50E425671B4D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3541AC13-3CF1-2B49-DE79-50E425671B4D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3541AC13-3CF1-2B49-DE79-50E425671B4D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {35C26391-9B7B-447A-AD4B-BED04667C36C}
+	EndGlobalSection
+EndGlobal
